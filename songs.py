@@ -1,0 +1,23 @@
+songs = [
+    "TumHiHo", "ChannaMereya", "KalaChashma", "DilDiyanGallan", "Zaalima", 
+    "Kabira", "TeraBanJaunga", "Bekhayali", "Ghungroo", "Raabta", 
+    "TujhMeinRabDikhtaHai", "JeeneLagaHoon", "Galliyan", "Subhanallah", "LondonThumakda", 
+    "PehlaNasha", "AgarTumSaathHo", "Samjhawan", "SunSaathiya", "TumMile", 
+    "Hawayein", "AankhonMeinTeri", "KabhiKabhiAditi", "TeraHoneLagaHoon", "ZaraZara", 
+    "KunFayaKun", "TeraYaarHoonMain", "NadaanParindey", "Iktara", "Gerua", 
+    "DheereDheere", "LutGaye", "Shayad", "TumJoAaye", "Pal", 
+    "RaatanLambiyan", "PeeLoon", "Sajda", "MastMagan", "MainRangSharbatonKa", 
+    "PhirLeAyaDil", "TumSeHi", "KalHoNaaHo", "Chogada", "Duniyaa", 
+    "AeDilHaiMushkil", "SoorajDoobaHain", "ILoveYou", "AfreenAfreen", "AyeMereHumsafar", 
+    "BolDoNaZara", "GallanGoodiyaan", "Dilbaro", "Jogi", "JanamJanam", 
+    "Pachtaoge", "Saibo", "SunoAisha", "Makhna", "TeraBanJaunga", 
+    "Khairiyat", "Banjaara", "Humdard", "Saiyaan", "MannBharryaa", 
+    "PeeLoon", "Shayad", "ChannaVe", "Ghungroo", "AajSeTeri", 
+    "PalPalDilKePaas", "TeriMitti", "HasiBanGaye", "SanamRe", "MeraMannKehneLaga", 
+    "Khamoshiyan", "Raabta", "VeMaahi", "TereSangYaara", "PehliNazarMein", 
+    "RokeNaRukeNaina", "EnnaSona", "NainowaleNe", "Bulleya", "Makhna", 
+    "TeraFitoor", "SunRahaHai", "TumMile", "JeeneLagaHoon", "Duniyaa", 
+    "TujheKitnaChahneLage", "DilIbaadat", "ThodiJagah", "PeeLoon", "MereRashkeQamar", 
+    "PhirKabhi", "KaunTujhe", "HumMarJayenge", "HumnavaMere", "MainTeraBoyfriend", 
+    "CocaCola", "Dilbar"
+]
