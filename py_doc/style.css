@@ -1,0 +1,135 @@
+/* General body styling */
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f4f4f9;
+    color: #333;
+    line-height: 1.6;
+  }
+  
+  /* Navigation bar styling */
+  #navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 240px;
+    height: 100%;
+    background: #34495e;
+    color: #ecf0f1;
+    padding: 20px 10px;
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
+  }
+  
+  #navbar header {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    text-align: center;
+    text-transform: uppercase;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    color: #ecdbba;
+  }
+  
+  #navbar ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  #navbar li {
+    margin-bottom: 15px;
+  }
+  
+  #navbar .nav-link {
+    color: #bdc3c7;
+    text-decoration: none;
+    font-size: 1.1rem;
+    transition: color 0.3s ease;
+  }
+  
+  #navbar .nav-link:hover {
+    color: #1abc9c;
+  }
+  
+  /* Main content styling */
+  #main-doc {
+    margin-left: 260px;
+    padding: 20px;
+  }
+  
+  .main-section {
+    background: #ffffff;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  .main-section:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  }
+  
+  .main-section header {
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+    color: #2c3e50;
+    text-transform: uppercase;
+  }
+  
+  .main-section p,
+  .main-section li {
+    margin: 10px 0;
+    font-size: 1rem;
+    color: #555;
+  }
+  
+  .main-section code {
+    background: #ecf0f1;
+    padding: 2px 5px;
+    border-radius: 4px;
+    color: #e74c3c;
+  }
+  
+  .main-section pre {
+    background: #f9f9f9;
+    padding: 10px;
+    border-left: 4px solid #3498db;
+    font-size: 0.9rem;
+    border-radius: 4px;
+    overflow-x: auto;
+  }
+  
+  /* Responsive design */
+  @media (max-width: 768px) {
+    #navbar {
+      position: static;
+      width: 100%;
+      height: auto;
+      box-shadow: none;
+    }
+  
+    #main-doc {
+      margin-left: 0;
+    }
+  
+    #navbar header {
+      text-align: left;
+    }
+  
+    #navbar ul {
+      display: flex;
+      flex-wrap: wrap;
+    }
+  
+    #navbar li {
+      margin: 5px;
+    }
+  
+    #navbar .nav-link {
+      font-size: 0.9rem;
+    }
+  }
+  
